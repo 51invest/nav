@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nav.51invest.com/sitemap.xml
